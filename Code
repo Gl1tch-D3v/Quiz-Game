@@ -1,0 +1,85 @@
+Score = 0
+
+print("Hello, Today You Are Going To Take A Quiz About Games..")
+
+print("The 1st Question is: When was roblox made?")
+
+print("A: Sep 1 2004")
+
+print("B: Sep 2 2018")
+
+print("C: Jan 12 2058")
+
+print("D: Sep 1 2006")
+
+answer1 = input("Write your answer here(choose A,B,C Or D)----->")
+
+if answer1 == "D":
+    print("Correct, Roblox was made in Sep 1 2006 while it was founded in Sep 1 2004 ")
+    Score = Score + 1
+elif answer1 == "A":
+    print("not quite, it was founded in Sep 1 2004 but it was Made in Sep 1 2006")
+elif answer1 == "C" or "B":
+    print("No, your answer is not correct")
+else:
+    print("choose one of the 4 options")
+
+print("The 2nd Question is: What is the most popular game on roblox?")
+
+print("A: Grow a Garden")
+
+print("B: Adopt Me")
+
+print("C: Brookhaven")
+
+print("D: Jailbreak")
+
+answer2 = input("Write your answer here(choose A,B,C Or D)----->")
+
+if answer2 == "A":
+    print("Correct, Grow a Garden is the most popular game on roblox")
+    Score = Score + 1
+elif answer2 == "B" or "C" or "D":
+    print("No, your answer is not correct, the correct answer is A: Grow a Garden")
+else:
+    print("choose one of the 4 options bro")
+
+print("The 3rd Question is: When was Minecraft made?")
+
+print("A: May 17 2009")
+
+print("B: Nov 18 2011")
+
+print("C: June 1 2010")
+
+print("D: Dec 20 2012")
+
+answer3 = input("Write your answer here(choose A,B,C Or D)----->")
+if answer3 == "A":
+    print("Correct, Minecraft was made on May 17 2009")
+    Score = Score + 1
+elif answer3 == "B" or "C" or "D":
+    print("No, your answer is not correct, the correct answer is A: May 17 2009")
+else:
+    print("choose one of the 4 options")
+
+print("The 4th Question is: What is the best selling game of all time?")
+
+print("A: Tetris")
+
+print("B: Minecraft")  
+
+print("C: Grand Theft Auto V")
+
+print("D: Wii Sports")
+
+answer4 = input("Write your answer here(choose A,B,C Or D)----->")
+if answer4 == "B":
+    print("Correct, Minecraft is the best selling game of all time")
+    Score = Score + 1
+elif answer4 == "A" or "C" or "D":
+    print("No, your answer is not correct, the correct answer is B: Minecraft")
+else:
+    print("choose one of the 4 options")
+print("Your Final Score Is", Score, "out of 4")
+
